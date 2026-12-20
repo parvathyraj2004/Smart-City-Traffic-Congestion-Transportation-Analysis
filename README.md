@@ -87,4 +87,4 @@ This project demonstrates how Tableau can transform raw urban traffic data into 
 
 ## Dashboard Screenshot
 
-![Smart City Traffic Dashboard](Screenshot 2026-09-22 205823.png)
+![Smart City Traffic Dashboard](Screenshot%202026-09-22%20205823.png)
